@@ -121,7 +121,7 @@ jobs:
 
       - name: Analyse SonarQube Cloud (Quality Gate)
         if: env.SONAR_TOKEN != ''
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         with:
           projectBaseDir: front
           args: >
